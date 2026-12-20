@@ -3,9 +3,9 @@
 <!-- START_LIVE_REPORT -->
 ## Live Weather Report — Multan
 
-* **Last Updated:** 2026-12-20 15:19 PKT
+* **Last Updated:** 2026-12-20 15:46 PKT
 * **Data Source Status:** Live (Open-Meteo API)
-* **Current State ($v_0$):** **Cloudy** (22.8 °C)
+* **Current State ($v_0$):** **Cloudy** (22.6 °C)
 * **Historical Training Size:** 4371 daily records
 * **Rolling Prediction Accuracy:** Pending first actual observation
 

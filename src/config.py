@@ -5,6 +5,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 IMAGES_DIR = BASE_DIR / "images"
+HEATMAP_PATH = IMAGES_DIR / "transition_heatmap.png"
+FORECAST_PLOT_PATH = IMAGES_DIR / "prediction_vs_actual.png"
 
 HISTORICAL_CSV = DATA_DIR / "historical_weather.csv"
 PREDICTION_LOG_CSV = DATA_DIR / "prediction_log.csv"
