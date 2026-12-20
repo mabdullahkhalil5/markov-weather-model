@@ -3,9 +3,9 @@
 <!-- START_LIVE_REPORT -->
 ## Live Weather Report — Multan
 
-* **Last Updated:** 2026-12-20 15:46 PKT
+* **Last Updated:** 2026-12-20 18:49 PKT
 * **Data Source Status:** Live (Open-Meteo API)
-* **Current State ($v_0$):** **Cloudy** (22.6 °C)
+* **Current State ($v_0$):** **☀️ Sunny** (16.8 °C)
 * **Historical Training Size:** 4371 daily records
 * **Rolling Prediction Accuracy:** Pending first actual observation
 
@@ -13,15 +13,15 @@
 **Sunny:** 41.79% | **Cloudy:** 35.53% | **Rainy:** 22.69%
 
 ### 7-Day Markov Chain Forecast ($v_k = v_0 P^k$)
-| Day | Sunny (%) | Cloudy (%) | Rainy (%) | Top Prediction |
-| :---: | :---: | :---: | :---: | :---: |
-| +1 | 23.8% | 56.2% | 20.0% | **Cloudy** |
-| +2 | 33.7% | 42.2% | 24.0% | **Cloudy** |
-| +3 | 38.1% | 37.7% | 24.2% | **Sunny** |
-| +4 | 40.0% | 36.3% | 23.7% | **Sunny** |
-| +5 | 40.9% | 35.8% | 23.3% | **Sunny** |
-| +6 | 41.4% | 35.6% | 23.0% | **Sunny** |
-| +7 | 41.6% | 35.6% | 22.9% | **Sunny** |
+| Date | Day | Forecast | Sunny | Cloudy | Rainy | Confidence |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Dec 21, 2026 | Monday | **☀️ Sunny** | 69.3% | 23.6% | 7.2% | 69.3% |
+| Dec 22, 2026 | Tuesday | **☀️ Sunny** | 55.0% | 31.4% | 13.7% | 55.0% |
+| Dec 23, 2026 | Wednesday | **☀️ Sunny** | 48.2% | 34.0% | 17.8% | 48.2% |
+| Dec 24, 2026 | Thursday | **☀️ Sunny** | 44.9% | 35.0% | 20.1% | 44.9% |
+| Dec 25, 2026 | Friday | **☀️ Sunny** | 43.3% | 35.3% | 21.4% | 43.3% |
+| Dec 26, 2026 | Saturday | **☀️ Sunny** | 42.5% | 35.4% | 22.0% | 42.5% |
+| Dec 27, 2026 | Sunday | **☀️ Sunny** | 42.2% | 35.5% | 22.4% | 42.2% |
 
 ### Visuals
 ![Transition Matrix Heatmap](images/transition_heatmap.png)
