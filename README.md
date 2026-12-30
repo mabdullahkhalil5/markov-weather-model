@@ -3,25 +3,25 @@
 <!-- START_LIVE_REPORT -->
 ## Live Weather Report — Multan
 
-* **Last Updated:** 2026-12-29 12:59 PKT
+* **Last Updated:** 2026-12-30 12:46 PKT
 * **Data Source Status:** Live (Open-Meteo API)
-* **Current State ($v_0$):** **☀️ Sunny** (16.7 °C)
-* **Historical Training Size:** 4380 daily records
-* **Rolling Prediction Accuracy:** 85.71% (35 evaluated)
+* **Current State ($v_0$):** **☁️ Cloudy** (15.7 °C)
+* **Historical Training Size:** 4381 daily records
+* **Rolling Prediction Accuracy:** 88.1% (42 evaluated)
 
 ### Long-Run Stationary Distribution ($\pi$)
-**Sunny:** 41.86% | **Cloudy:** 35.51% | **Rainy:** 22.63%
+**Sunny:** 41.87% | **Cloudy:** 35.50% | **Rainy:** 22.63%
 
 ### 7-Day Markov Chain Forecast ($v_k = v_0 P^k$)
 | Date | Day | Forecast | Sunny | Cloudy | Rainy | Confidence |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| Dec 30, 2026 | Wednesday | **☀️ Sunny** | 69.3% | 23.6% | 7.1% | 69.3% |
-| Dec 31, 2026 | Thursday | **☀️ Sunny** | 55.0% | 31.4% | 13.6% | 55.0% |
-| Jan 01, 2027 | Friday | **☀️ Sunny** | 48.2% | 34.0% | 17.7% | 48.2% |
-| Jan 02, 2027 | Saturday | **☀️ Sunny** | 45.0% | 34.9% | 20.1% | 45.0% |
-| Jan 03, 2027 | Sunday | **☀️ Sunny** | 43.4% | 35.3% | 21.3% | 43.4% |
-| Jan 04, 2027 | Monday | **☀️ Sunny** | 42.6% | 35.4% | 22.0% | 42.6% |
-| Jan 05, 2027 | Tuesday | **☀️ Sunny** | 42.2% | 35.5% | 22.3% | 42.2% |
+| Dec 31, 2026 | Thursday | **☁️ Cloudy** | 23.9% | 56.2% | 19.9% | 56.2% |
+| Jan 01, 2027 | Friday | **☁️ Cloudy** | 33.8% | 42.2% | 24.0% | 42.2% |
+| Jan 02, 2027 | Saturday | **☀️ Sunny** | 38.1% | 37.7% | 24.1% | 38.1% |
+| Jan 03, 2027 | Sunday | **☀️ Sunny** | 40.1% | 36.2% | 23.6% | 40.1% |
+| Jan 04, 2027 | Monday | **☀️ Sunny** | 41.0% | 35.8% | 23.2% | 41.0% |
+| Jan 05, 2027 | Tuesday | **☀️ Sunny** | 41.5% | 35.6% | 22.9% | 41.5% |
+| Jan 06, 2027 | Wednesday | **☀️ Sunny** | 41.7% | 35.5% | 22.8% | 41.7% |
 
 ### Visuals
 ![Transition Matrix Heatmap](images/transition_heatmap.png)
